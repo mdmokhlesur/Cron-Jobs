@@ -1,0 +1,1 @@
+- CRON JOB is auto mation tool to repeated work (e.g., API call, Function Call, Small Task)
